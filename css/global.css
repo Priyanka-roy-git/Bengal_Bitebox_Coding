@@ -1,0 +1,58 @@
+/* ********************for main layout******************** */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root{
+   --primary-color: #E63946;
+   --secondary-color: #FFA629;
+   --text-color: #1D1D1D;
+   --light-color: #616161;
+   --heading-color: #59151B;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 20px;
+    font-family: "Roboto", sans-serif;
+    /* font-family: "Cormorant Garamond", serif; */
+}
+
+.container {
+    width: 1170px;
+    margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.clear {
+    clear: both;
+}
+
+figure,figcaption{
+    margin: 0;
+    padding: 0;
+}

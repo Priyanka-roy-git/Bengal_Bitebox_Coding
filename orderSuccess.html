@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Success</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/loginDrawer.css">
+    <link rel="stylesheet" href="../css/orderSuccess.css">
+</head>
+
+<body>
+    <header id="header-placeholder"></header>
+    <div id="login-placeholder"></div>
+
+
+
+    <!-- Success Card -->
+
+    <section class="success-card">
+        <div class="container">
+
+            <div class="success-icon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h2>
+                Order Placed
+                <span>Successfully!</span>
+            </h2>
+            <p class="message">
+                Thank You For Choosing <mark> Bengal Bitebox </mark>
+                <br>
+                We Have Received Your Order And It's Being Prepared With Love.
+            </p>
+            <div class="order-id">
+                <small>ORDER ID</small>
+                <h3>BBX20260524098</h3>
+            </div>
+            <p class="confirmation">
+                A Confirmation Has Been Sent To Your Phone Number
+            </p>
+
+        </div>
+        <div class="clear"></div>
+    </section>
+
+
+    <!-- Info Cards -->
+
+    <section class="info-grid">
+        <div class="container">
+            <figure class="info-box">
+                <img src="../assets/images/orderSuccess/delivery img.svg" alt="delivery Icon" />
+
+                <figcaption>
+                    <h4>Estimated delivery time</h4>
+                    <span class="delivery-time">30-40 mins</span>
+                    <p>stay tuned! Your delicious <br> meal is on the way.</p>
+                </figcaption>
+            </figure>
+
+            <figure class="info-box">
+                <img src="../assets/images/orderSuccess/deliveryAddimg.svg" alt="Address Icon" />
+
+                <figcaption>
+                    <h4>Delivery Address</h4>
+                    <span class="delivery-address">House no.20,Chakdah</span>
+                    <p>Netaji Subhash Chandra Road, <br>
+                        Kolkata-700093</p>
+                </figcaption>
+            </figure>
+
+            <figure class="info-box">
+                <img src="../assets/images/orderSuccess/cashimg.svg" alt="Payment Icon" />
+
+                <figcaption>
+                    <h4>Payment Method</h4>
+                    <span class="payment-method">Cash On Delivery</span>
+                    <p>Pay when your order is <br> delivered.</p>
+                </figcaption>
+            </figure>
+        </div>
+        <div class="clear"></div>
+
+    </section>
+
+
+    <!-- Tracking -->
+
+    <section class="tracking-card">
+        <div class="container">
+            <button class="status-btn">
+                <img src="../assets/images/orderSuccess/track.svg" alt="Track Order Icon">
+                Track Your Order
+            </button>
+
+            <div class="tracking-line">
+
+                <figure class="step active">
+                    <div class="circle">
+                        <img src="../assets/images/orderSuccess/food.svg" alt="food Icon">
+                    </div>
+                    <figcaption>
+                        <h5>Order Confirmed</h5>
+
+                        <p>Your order has been <br>
+                            confirmed successfully.</p>
+                    </figcaption>
+                </figure>
+
+                <div class="step active">
+                    <div class="circle">
+                        <img src="../assets/images/orderSuccess/preparing.svg" alt="Clock Icon">
+                    </div>
+
+                    <h5>Prepared</h5>
+
+                    <p>We have prepared <br>
+                        your delicious food.</p>
+                </div>
+
+                <div class="step active">
+                    <div class="circle">
+                        <img src="../assets/images/orderSuccess/out for delivery.svg" alt="Truck Icon">
+                    </div>
+
+                    <h5>Out For Delivery</h5>
+
+                    <p>Our rider is on the way <br>
+                        to deliver your order.</p>
+                </div>
+
+                <div class="step">
+                    <div class="circle">
+                        <img src="../assets/images/orderSuccess/delivered.svg" alt="Delivered Icon">
+                    </div>
+
+                    <h5>Delivered</h5>
+
+                    <p>Your order has been <br>
+                        delivered. Enjoy!</p>
+                </div>
+
+            </div>
+
+            <!-- <small>
+                You will receive a call from our rider before delivery.
+            </small> -->
+
+        </div>
+        <div class="clear"></div>
+    </section>
+
+
+    <!-- Order Summary -->
+
+    <section class="summary-card">
+        <div class="container">
+            <h3>
+                <img src="../assets/icons/Cart_page/cart.svg" alt="Cart" />
+                ORDER SUMMARY
+            </h3>
+
+            <main class="summary-content">
+
+                <!-- Left Side -->
+                <div class="items" id="orderItems"></div>
+
+                <!-- Right Side -->
+                <div class="bill">
+
+                    <div>
+                        <span>
+                            Sub Total (<span id="itemCount">0</span> items)
+                        </span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+
+                    <div>
+                        <span>Delivery Fee</span>
+                        <span>₹30</span>
+                    </div>
+
+                    <div>
+                        <span>Packaging Fee</span>
+                        <span>₹10</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="total">
+                        <span>Total Amount</span>
+                        <span id="totalAmount">₹0</span>
+                    </div>
+
+                    <small>
+                        Discount -
+                        <span id="discount">₹0</span>
+                    </small>
+
+                    <hr>
+
+                    <div class="grand">
+                        <span>Grand Total</span>
+                        <span id="grandTotal">₹0</span>
+                    </div>
+
+                </div>
+
+            </main>
+        </div>
+        <div class="clear"></div>
+    </section>
+
+
+    <!-- Support -->
+
+    <section class="support-card">
+        <div class="container">
+            <figure class="support-left">
+
+                <img src="../assets/images/orderSuccess/helpsectionImg.png" alt="Support Icon" />
+
+                <figcaption>
+                    <h4>We are on the way!</h4>
+                    <p>
+                        Our rider will reach you soon with your <br> hot and delicious food.
+                    </p>
+                </figcaption>
+
+            </figure>
+
+            <main class="support-right">
+                <figure class="top-section">
+                    <img src="../assets/images/orderSuccess/headphone.png" alt="Support Icon" />
+
+                    <figcaption>
+                        <h4>Need Help?</h4>
+
+                        <p>
+                            If you have any questions or need assistance with <br> your order .
+                        </p>
+                    </figcaption>
+                </figure>
+                <button>
+                    Contact Support
+                </button>
+
+            </main>
+        </div>
+        <div class="clear"></div>
+    </section>
+
+
+    <main class="shopping-btn">
+        <div class="container">
+            
+                <a href="/menu.html">
+                Continue Ordering
+                <i class="fa-solid fa-arrow-right"></i>
+                </a>
+        </div>
+        <div class="clear"></div>
+    </main>
+
+
+    <!-- Footer Component -->
+    <footer id="footer-placeholder"></footer>
+    <!-- JS -->
+    <script src="../js/layout.js"></script>
+    <script src="../js/pages/orderSuccess.js"></script>
+
+<script src="./js/auth.js" defer></script>
+</body>
+
+</html>

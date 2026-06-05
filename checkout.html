@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/loginDrawer.css">
+
+    <link rel="stylesheet" href="/css/checkout.css">
+</head>
+
+<body>
+    <header id="header-placeholder"></header>
+    <div id="login-placeholder"></div>
+
+
+    <section class="checkout-container">
+        <div class="container">
+            <div class="checkout-heading">
+                <h1>
+                    <img src="../assets/icons/Checkout_page/Vector.svg" alt="Cart" />
+                    CHECKOUT
+                </h1>
+
+                <p>
+                    Almost There! Please Fill In Your Details And Place Your Order.
+                </p>
+            </div>
+
+            <div class="checkout-layout">
+
+                <!-- LEFT -->
+
+                <div class="left-section">
+
+                    <!-- Delivery -->
+
+                    <div class="card">
+
+                        <div class="card-title">
+                            <img src="../assets/icons/Checkout_page/deliveryDetails.svg" alt="Location Icon" />
+                            Delivery Details
+                        </div>
+
+                        <form class="form-body">
+
+                            <div class="field">
+                                <label>Delivery Address</label>
+
+                                <div class="input-box">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input id="fullName" type="text" placeholder="Enter Your Name" required>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <div class="input-box">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input id="phone" type="tel" placeholder="Enter Your Phone Number" required>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <div class="input-box textarea-box">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <textarea id="address" placeholder="House No, Street No, Area" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="input-box">
+                                    <input id="city" type="text" placeholder="Enter City" required>
+                                </div>
+
+                                <div class="input-box">
+                                    <input id="pincode" type="text" placeholder="Enter Pincode" required>
+                                </div>
+                            </div>
+
+                            <label class="checkbox">
+                                <input type="checkbox">
+                                Save This Address For Future Order
+                            </label>
+
+                        </form>
+
+                    </div>
+
+                    <!-- Payment -->
+
+                    <div class="card">
+
+                        <div class="card-title">
+                            <img src="../assets/icons/Checkout_page/payment.svg" alt="Payment Icon" />
+                            Payment Method
+                        </div>
+
+                        <div class="payment-option">
+                            <label>
+
+                                <div>
+                                    <input type="radio" name="payment" checked>
+                                    Cash on Delivery
+                                    <p>Pay When Your Order Is Delivered</p>
+                                </div>
+
+                                <i class="fa-solid fa-money-bill"></i>
+
+                            </label>
+                        </div>
+
+                        <div class="payment-option">
+                            <label>
+
+                                <div>
+                                    <input type="radio" name="payment">
+                                    UPI
+                                    <p>Pay Using Any UPI App</p>
+                                </div>
+
+                                <i class="fa-brands fa-google-pay"></i>
+
+                            </label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT -->
+
+                <div class="summary-card">
+
+                    <div class="summary-header">
+
+                        <i class="fa-solid fa-basket-shopping"></i>
+
+                        <h2>Order Summary</h2>
+
+                    </div>
+
+                    <div id="cartItems"></div>
+
+                    <div class="price-summary">
+
+                        <div>
+                            <span>
+                                Sub Total (<span id="itemCount">0</span> items)
+                            </span>
+                            <span id="subtotal">₹ 0</span>
+                        </div>
+
+                        <div>
+                            <span>Delivery Fee</span>
+                            <span>₹ 30</span>
+                        </div>
+
+                        <div>
+                            <span>Packaging Fee</span>
+                            <span>₹ 10</span>
+                        </div>
+
+                        <div class="total">
+                            <span>Total Amount</span>
+                            <span id="totalAmount">₹ 0</span>
+                        </div>
+
+                        <small>
+                            Coupon Discount -
+                            <span id="discount">₹ 0</span>
+                        </small>
+
+                        <div class="grand-total">
+                            <span>Grand Total</span>
+                            <span id="grandTotal">₹ 0</span>
+                        </div>
+
+                    </div>
+
+                    <!-- <div class="coupon">
+
+                    <input type="text" placeholder="Enter coupon code">
+
+                    <button>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div> -->
+
+                </div>
+
+            </div>
+
+
+
+
+            <div class="place-order">
+
+               <button id="placeOrderBtn">
+
+    <i class="fa-solid fa-lock"></i>
+
+    Place Order
+
+    <span id="placeOrderPrice">
+        ₹ 0
+    </span>
+
+    <i class="fa-solid fa-circle-arrow-right"></i>
+
+</button>
+
+                <p class="terms">
+                    by placing this order, you agree to our <mark> terms & conditions </mark> and <mark>privacy
+                        policy</mark>.
+                </p>
+
+            </div>
+        </div>
+        <div class="clear"></div>
+    </section>
+
+    <!-- Footer Component -->
+    <footer id="footer-placeholder"></footer>
+    <!-- JS -->
+    <script src="../js/layout.js"></script>
+    <script src="../js/pages/checkout.js"></script>
+
+    <script src="./js/auth.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/loginDrawer.css">
+    <link rel="stylesheet" href="/css/myProfile.css">
+</head>
+<body>
+    <header id="header-placeholder"></header>
+    <div id="login-placeholder"></div>
+    
+<section class="myProfile">
+    <div class="container">
+<h1>My Profile</h1>
+<p class="sub">Manage your profile, addresses </p>
+
+<!-- PROFILE -->
+<div class="card">
+  <div class="card-header"><img src="./assets/icons/Profile_Dropdown_popup/Group.svg">Profile Information</div>
+
+  <div class="profile">
+    <img src="./assets/icons/Profile_Dropdown_popup/profile img section.png">
+
+    <div class="info">
+      <label>Full Name</label>
+      <h3 id="name" class="name">Priyanka Roy</h3>
+
+      <label>Phone Number</label>
+      <h3 id="phone">+91 9038434308</h3>
+    </div>
+
+    <button class="btn" onclick="openProfile()"><img src="./assets/icons/Profile_Dropdown_popup/edit icon.svg"> Edit Profile</button>
+  </div>
+</div>
+
+<!-- ADDRESS -->
+<div class="card">
+  <div class="save-header">
+    Saved Addresses
+    <button class="btn" onclick="openAddr()">+ Add New Address</button>
+  </div>
+
+  <div class="addr-list" id="list"></div>
+</div>
+<div>
+  
+</div>
+
+<p class="secure-stat"><img src="../assets/icons/Profile_Dropdown_popup/secure.svg">Your addresses are secure and will only be used for delivery purposes.</p>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="box">
+    <h3 id="title">Add Address</h3>
+
+    <select id="type">
+      <option>Home</option>
+      <option>Work</option>
+      <option>Other</option>
+    </select>
+
+    <input id="line" placeholder="Address">
+    <input id="landmark" placeholder="Landmark">
+    <input id="ph" placeholder="Phone">
+
+    <button class="save" onclick="saveAddr()">Save</button>
+  </div>
+</div>
+
+</div>
+<div class="toast" id="toast"></div>
+<div class="clear"></div>
+</section>
+
+
+    <!-- Footer Component -->
+    <footer id="footer-placeholder"></footer>
+    <!-- JS -->
+    <script src="./js/layout.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/pages/myProfile.js"></script>
+</body>
+</html>

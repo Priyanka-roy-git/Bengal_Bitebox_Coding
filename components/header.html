@@ -1,0 +1,95 @@
+<header class="desktop-header">
+    <div class="container">
+
+        <a href="#" class="logo">
+            <img src="../assets/images/header_section/Logo section.png" alt="Bengal Bitebox Logo">
+        </a>
+
+
+        <nav class="menu">
+            <a href="../index.html">Home</a>
+            <a href="../menu.html">Menu</a>
+            <a href="../about.html">About Us</a>
+            <a href="../contact.html">Contact Us</a>
+        </nav>
+
+
+        <div class="header-actions">
+            <a href="../cart.html">
+                <img src="../assets/images/header_section/menu_cart.svg" alt="Cart" class="cart-icon">
+            </a>
+
+            <!-- FIXED: added profile-wrapper like mobile -->
+            <div class="profile-wrapper">
+                <button class="login-btn js-login-btn">
+                    <img src="../assets/images/profile icon.svg">
+                </button>
+
+                <div id="profileDropdown" class="profile-dropdown">
+                    <a href="/myProfile.html"><img src="../assets/images/header_section/profile.svg"> My Profile</a>
+                    <a href="/myOreders.html"><img src="../assets/images/header_section/orders.svg">My Orders</a>
+                    <a href="#" id="logoutBtn">Logout</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</header>
+<!-- Mobile Header -->
+<header class="mobile-header">
+
+    <div class="mobile-container">
+
+        <a href="#" class="logo">
+            <img src="../assets/images/header_section/Logo section.png" alt="">
+        </a>
+
+        <button id="hamburger">
+            ☰
+        </button>
+
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+
+        <a href="../index.html">Home</a>
+        <a href="../menu.html">Menu</a>
+        <a href="../about.html">About Us</a>
+        <a href="../contact.html">Contact Us</a>
+
+        <div class="mobile-actions">
+
+            <a href="../cart.html">
+                <img src="../assets/images/header_section/menu_cart.svg" alt="">
+            </a>
+
+            <!-- <button class="login-btn">
+                <img src="../assets/images/profile icon.svg" alt="">
+            </button> -->
+
+            <div class="profile-wrapper">
+                <button class="login-btn js-login-btn">
+                    <img src="../assets/images/profile icon.svg">
+                </button>
+
+                <div id="profileDropdown" class="profile-dropdown">
+                    <a href="/myProfile.html"><img src="../assets/images/header_section/profile.svg"> My Profile</a>
+                    <a href="/myOreders.html"><img src="../assets/images/header_section/orders.svg">My Orders</a>
+                    <a href="#" id="logoutBtn">Logout</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+<script>
+    document.addEventListener("click", (e) => {
+        if (e.target.closest("#hamburger")) {
+            document
+                .getElementById("mobileMenu")
+                ?.classList.toggle("active");
+        }
+    });
+</script>

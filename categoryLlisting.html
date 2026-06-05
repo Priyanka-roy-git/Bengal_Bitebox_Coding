@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>category listing page</title>
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/loginDrawer.css">
+    <link rel="stylesheet" href="./css/categoryListing.css">
+</head>
+
+<body>
+    <header id="header-placeholder"></header>
+    <div id="login-placeholder"></div>
+
+    <section id="hero-banner">
+        <div class="container">
+
+            <main class="hero-text">
+                <img src="../assets/images/Menu_page/Group.svg" alt="crown" class="crown">
+
+                <h1>OUR
+                    <mark> MENU</mark>
+                </h1>
+
+                <p>signature dishes crafted with authentic <br>
+                    bengali spices and premium ingredients.</p>
+
+            </main>
+        </div>
+        <div class="clear"></div>
+    </section>
+
+
+    <section class="category-listing">
+<div class="container">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <img src="../assets/images/category_listing_page/home.svg" alt="home" class="breadcrumb-icon">
+            <a href="./menu.html">Home</a>
+
+            <span>></span>
+
+            <a href="./menu.html">Menu</a>
+
+            <span>></span>
+
+            <span id="categoryTitle">
+                Chef's Specials
+            </span>
+
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+
+            <div class="search-box">
+                <img src="./assets/images/category_listing_page/search.svg" alt="search" class="search-icon">
+                <input type="text" id="searchInput" placeholder="Search your favourite food...">
+            </div>
+
+            <div class="food-filter">
+
+                <button class="filter-btn active" data-type="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-type="veg">
+                    Veg
+                </button>
+
+                <button class="filter-btn" data-type="nonveg">
+                    Non Veg
+                </button>
+
+            </div>
+
+            <select id="sortSelect">
+                <option value="all">Sort By</option>
+                <option value="new">Newest</option>
+                <option value="popular">Popular</option>
+                <option value="trending">Trending</option>
+                <option value="rating">Highest Rated</option>
+            </select>
+
+        </div>
+
+        <div class="food-grid" id="foodGrid"></div>
+
+        <!-- Toast Message -->
+<div id="toast" class="toast"></div>
+
+</div>
+    </section>
+
+    <section class="offerSection">
+        <div class="container">
+            <main class="text-container">
+                    <h2>Limited Time Offer</h2>
+                    <h3>Couple Combo Special</h3>
+                    <h4>
+                        <img src="../assets/images/category_listing_page/heart.svg" alt="heart" class="heart-icon">
+                        Perfect Combo For Two
+                        <img src="../assets/images/category_listing_page/heart.svg" alt="heart" class="heart-icon">
+                    </h4>
+
+                    <a href="./menu.html" class="order-btn">Order Now</a>
+            </main>
+        </div>
+        <div class="clear"></div>
+        </section>
+
+
+
+
+    <!-- WHY CHOOSE -->
+
+    <section class="whyChooseSection">
+        <div class="container">
+            <h2>Why Choose Us</h2>
+
+
+            <main class="why">
+
+                <main class="why-box">
+                    <main class="why-icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </main>
+                    <h4>Fresh Ingredients</h4>
+                    <p>We use only Fresh & <br> high quality ingredients.</p>
+                </main>
+
+                <main class="why-box">
+                    <main class="why-icon yellow">
+                        <i class="fa-solid fa-tags"></i>
+                    </main>
+                    <h4>Affordable Price</h4>
+                    <p>Best quality food at <br> reasonable prices.</p>
+                </main>
+
+                <main class="why-box">
+                    <main class="why-icon orange">
+                        <i class="fa-solid fa-shield"></i>
+                    </main>
+                    <h4>Hygienic Cooking</h4>
+                    <p>We follow strict hygiene <br> and safety standard.</p>
+                </main>
+
+                <main class="why-box">
+                    <main class="why-icon green">
+                        <i class="fa-solid fa-wallet"></i>
+                    </main>
+                    <h4>Easy Payment</h4>
+                    <p>COD, cash, Card and <br> more available</p>
+                </main>
+
+            </main>
+
+        </div>
+        <div class="clear"></div>
+    </section>
+    <!-- Footer Component -->
+    <footer id="footer-placeholder"></footer>
+    <!-- JS -->
+    <script src="./js/layout.js"></script>
+    <script src="./js/pages/categoryListing.js"></script>
+    
+    <script src="./js/auth.js" defer></script>
+    
+</body>
+
+</html>

@@ -1,0 +1,534 @@
+/* ================= HERO SECTION ================= */
+.hero-section {
+    background-image: url('../../assets/images/Aboutpage/hero_banner.png');
+    background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 73vh;
+    color: #ffffff;
+     display: flex;
+  align-items: center;
+}
+.hero-section h3 {
+font-size: 24px;
+    line-height: 1.2;
+    font-weight: 500;
+    letter-spacing: 2px;
+     margin-bottom: 0.5rem;
+}
+
+.hero-section h1 {
+    font-family: "Cormorant Garamond", serif;
+  font-size: 64px;
+  line-height: 1;
+     margin-bottom: 2.8rem;
+  font-weight: 600;
+  position: relative;
+    color: var(--secondary-color);
+}
+.hero-section h1::after {
+  content: "";
+    position: absolute;
+    left: 0;
+    bottom: -16px;
+    width: 78px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: #fff;
+}
+
+.hero-section p {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: capitalize;
+     margin-bottom: 2.8rem;
+}
+
+.explore-btn {
+    background: var(--secondary-color);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 16px 28px;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 15px rgba(255, 138, 0, 0.3);
+    transition: transform 0.2s;
+}
+
+.explore-btn i {
+    font-size: 16px;
+}
+
+.explore-btn:hover {
+    background-color: #e59510;
+    transform: translateY(-1px);
+}
+
+/* ================= WHO WE ARE SECTION ================= */
+.aboutUsSection {
+    padding: 60px 0;
+}
+.aboutUsSection .aboutSectionImg{
+    width:37rem;
+}
+.aboutUsSection .container {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.who-content h3 {
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 500;
+    color: var(--secondary-color);
+    margin-bottom: 0.2rem;
+}
+
+.who-content h2 {
+   font-family: "Cormorant Garamond", serif;
+    font-size: 44px;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+.who-content p {
+        font-size: 18px;
+    line-height: 24px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+    color: var(--text-color);
+     margin-bottom: 2rem;
+
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+        gap: 36px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.feature-item figcaption {
+       font-weight: 400;
+    font-size: 16px !important;
+    letter-spacing: 1px;
+}
+
+
+/* ================= WHY CHOOSE US SECTION ================= */
+.why-choose-us {
+    text-align:center;
+}
+.why-choose-us h3{
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: var(--secondary-color);
+    margin-bottom: 0.2rem;
+}
+.why-choose-us h2{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 46px;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.counter-grid {
+    display: flex;
+    justify-content: center; 
+    gap: 4rem;               
+    flex-wrap: wrap;        
+    margin-bottom: 60px;
+}
+
+.counter-card {
+    background-color: #cfcfcf20;
+    box-shadow: 4px 4px 4px #00000045;
+    border-radius: 6px;
+    padding: 12px 4px;
+    transition: transform 0.3s;
+    width: 180px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+
+.counter-card:hover {
+    transform: translateY(-5px);
+}
+
+.counter-icon {
+    color: var(--primary-orange);
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.counter-card h3 {
+    font-size: 26px;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.counter-card p {
+    font-size: 16px;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* imageContainerSection */
+
+.imageContainerSection {
+    margin-bottom: 50px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.card {
+    position: relative;
+    border-radius: 22px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 178px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.06);
+}
+
+.tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 5;
+    padding: 4px 12px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.bestseller {
+    background: #ff4343;
+}
+
+.trending {
+    background: #ffb400;
+}
+
+.save {
+    background: #ff4d4d;
+}
+
+.new {
+    background: #ffb400;
+}
+
+
+
+/* order-banner  */
+.orderBanner {
+    margin: 50px 0;
+}
+
+.orderBanner .container {
+    background-color: #EF3E4A;
+    border-radius: 16px;
+    padding: 48px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.banner-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: #ffffff;
+}
+
+.orderBanner .banner-content .foodIcon {
+    width: 5rem;
+}
+
+.banner-content .banner-caption h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 1.8rem;
+    letter-spacing: 0.5px;
+}
+
+.banner-content .banner-caption p {
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.food-icon {
+    font-size: 52px;
+    color: #FFAA1D;
+    display: flex;
+    align-items: center;
+}
+
+
+.text-group h2 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 0 0 8px 0;
+    letter-spacing: 0.5px;
+}
+
+.text-group p {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 400;
+    margin: 0;
+    opacity: 0.95;
+}
+
+.order-btn {
+    background-color: #FFAA1D;
+    color: #ffffff;
+    border: none;
+    padding: 16px 28px;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.order-btn i {
+    font-size: 16px;
+}
+
+.order-btn:hover {
+    background-color: #e59510;
+    transform: translateY(-1px);
+}
+
+/* =========================
+   Tablet + Mobile
+========================= */
+
+@media (max-width: 1200px){
+
+    .hero-section{
+        position: relative;
+        min-height: 50vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* Overlay */
+    .hero-section::before{
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.288);
+        z-index: 1;
+    }
+
+    .hero-section .container{
+        position: relative;
+        z-index: 2;
+    }
+
+
+    .hero-section h1::after{
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60px;
+    }
+
+    /* Hide paragraph */
+    .hero-section p{
+        display: none;
+    }
+
+       .aboutUsSection{
+        padding: 50px 0;
+    }
+
+    .aboutUsSection .container{
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .aboutUsSection .aboutSectionImg{
+        width: 90%;
+    }
+
+    .feature-item{
+            justify-items: start;
+    }
+
+    .why-choose-us h3{
+        font-size: 20px;
+    }
+
+    .why-choose-us h2{
+        font-size: 38px;
+        margin-bottom: 30px;
+    }
+
+    .counter-grid{
+        gap: 25px;
+        margin-bottom: 50px;
+    }
+
+    .counter-card{
+        width: 220px;
+    }
+
+      .imageContainerSection .products{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .imageContainerSection .products .card{
+        width: 100%;
+        max-width: 350px;
+    }
+     .orderBanner .container{
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding: 40px 25px;
+    }
+
+    .banner-content{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .orderBanner .banner-content .foodIcon{
+        margin-bottom: 10px;
+    }
+
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 768px){
+
+    .hero-section{
+        min-height: 45vh;
+    }
+
+    .hero-section h1{
+        font-size: 45px;
+    }
+
+    .hero-section h1::after{
+        width: 50px;
+        height: 3px;
+    }
+
+
+    .aboutUsSection{
+        padding: 40px 0;
+    }
+
+    .aboutUsSection .aboutSectionImg{
+        max-width: 100%;
+    }
+
+    .who-content p{
+        line-height: 1.6;
+        margin-bottom: 0;
+    }
+
+    .features-grid{
+        display:none
+    }
+
+    .feature-item{
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    .feature-item figcaption{
+        font-size: 14px !important;
+    }
+
+     .why-choose-us h3{
+        font-size: 18px;
+    }
+
+    .why-choose-us h2{
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .counter-grid{
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        margin-bottom: 40px;
+    }
+
+    .counter-card{
+        width: 100%;
+        max-width: 300px;
+        padding: 16px;
+    }
+
+    .counter-icon{
+        font-size: 22px;
+    }
+
+    .counter-card h3{
+        font-size: 22px;
+    }
+
+    .counter-card p{
+        font-size: 14px;
+    }
+     .orderBanner{ 
+       display: none;
+    }
+}

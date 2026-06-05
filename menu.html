@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bengal Bitebox Menu page</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <!-- Component CSS -->
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/footer.css">
+   <link rel="stylesheet" href="../css/loginDrawer.css">
+  <link rel="stylesheet" href="../css/pages/menu.css" />
+</head>
+
+<body>
+  <header id="header-placeholder"></header>
+  <div id="login-placeholder"></div>
+
+  <!-- Hero Banner -->
+  <section id="hero-banner">
+    <div class="container">
+
+      <main class="hero-text">
+        <img src="../assets/images/Menu_page/Group.svg" alt="crown" class="crown">
+
+        <h1>OUR
+          <mark> MENU</mark>
+        </h1>
+
+        <p>Delicious meal, freshly prepared with <br>
+          quality ingredients and delivered hot to <br>
+          your doorstep.</p>
+
+      </main>
+    </div>
+    <div class="clear"></div>
+  </section>
+
+
+
+  <section class="menuContainer">
+    <div class="container">
+
+      <main class="menuItems">
+        <button class="menu-btn active">
+          <img src="../assets/icons/Menu_page/all icon.svg" alt="All" class="menu-icon">All
+        </button>
+
+        <button class="menu-btn">
+          <img src="../assets/icons/Menu_page/chef's.svg" alt="Chef's Special" class="menu-icon"> Chef's Special
+        </button>
+
+        <button class="menu-btn">
+          <img src="../assets/icons/Menu_page/combos.svg" alt="Combos" class="menu-icon"> Combos
+        </button>
+
+        <button class="menu-btn">
+          <img src="../assets/icons/Menu_page/rice_bowl.svg" alt="Rice Bowl" class="menu-icon"> Rice Bowl
+        </button>
+
+        <button class="menu-btn">
+          <img src="../assets/icons/Menu_page/bengaliIcon.svg" alt="Bengali Chicken" class="menu-icon"> Bengali Chicken
+        </button>
+
+        <button class="menu-btn">
+          <img src="../assets/icons/Menu_page/roll.svg" alt="Rolls" class="menu-icon"> Rolls
+        </button>
+
+        <button class="menu-btn">
+          <img src="../assets/icons/Menu_page/thali.svg" alt="Bengali Thali" class="menu-icon"> Bengali Thali
+        </button>
+      </main>
+
+      <!-- itemContainer -->
+
+      <main class="popularItemsmain" data-category="chef-specials">
+
+        <main class="section-title">
+          <div class="leftSection">
+            <img src="../assets/images/Menu_page/noto_fire.svg" alt="chef's hat" class="section-icon">
+            <h2>chef's special menu</h2>
+          </div>
+          <a href="/categoryLlisting.html?category=chef-specials">View All
+            <img src="../assets/icons/home_page/view arrow.svg" alt="arrow" class="arrow-icon">
+          </a>
+        </main>
+
+        <main class="itemContainer">
+
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/bengali1.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Kosha (Bengali Style)</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 399</p>
+                </main>
+                <main class="rating">
+                  ★ 4.9 <span>(410)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 2 -->
+          <figure class="card">
+            <span class="tag">BESTSELLER</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/SpicyChickenBowl.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Spicy Chicken Bowl</h3>
+              <main class="bottom-row">
+
+                <main>
+                  <p class="price">₹ 219</p>
+                </main>
+                <main class="rating">
+                  ★ 4.8 <span>(368)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 3 -->
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/PaneerDelightPlatter.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Paneer Delight Platter</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 149</p>
+                </main>
+                <main class="rating">
+                  ★ 4.3 <span>(668)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 4 -->
+          <figure class="card">
+            <span class="tag new">NEW</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/FamilyBucket.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Family Bucket</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">
+                    <!-- <span class="old-price">₹ 899</span> -->
+                    ₹ 699
+                  </p>
+                </main>
+                <main class="rating">
+                  ★ 4.4 <span>(308)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+        </main>
+      </main>
+
+      <main class="popularItemsmain" data-category="combos">
+
+        <main class="section-title">
+          <div class="leftSection">
+            <img src="../assets/images/Menu_page/combo icon.svg" alt="chef's hat" class="section-icon">
+
+            <h2>combos and meal boxes</h2>
+          </div>
+          <a href="/categoryLlisting.html?category=combos">View All
+            <img src="../assets/icons/home_page/view arrow.svg" alt="arrow" class="arrow-icon">
+          </a>
+        </main>
+
+        <main class="itemContainer">
+
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/chickenComboBox.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Combo Box</h3>
+              <main class="bottom-row">
+                <div>
+                  <p class="price">₹ 299</p>
+                </main>
+                <main class="rating">
+                  ★ 4.8 <span>(410)</span>
+                </main>
+              
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+          
+
+          <!-- CARD 2 -->
+          <figure class="card">
+            <span class="tag">BESTSELLER</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/FamilyMealBox.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Family Meal Box</h3>
+              <main class="bottom-row">
+
+                <main>
+                  <p class="price">₹ 499</p>
+                </main>
+                <main class="rating">
+                  ★ 4.6 <span>(368)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 3 -->
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/PaneerComboMeal.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Paneer Combo Meal</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 279</p>
+                </main>
+                <main class="rating">
+                  ★ 4.5 <span>(668)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 4 -->
+          <figure class="card">
+            <span class="tag new">NEW</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/DoubleChickenFeast.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Double Chicken Feast</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">
+                    <!-- <span class="old-price">₹ 899</span> -->
+                    ₹ 549
+                  </p>
+                </main>
+                <main class="rating">
+                  ★ 4.9 <span>(308)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+          </main>
+
+        </main>
+      </main>
+
+      <main class="popularItemsmain" data-category="rice-bowls">
+
+        <main class="section-title">
+          <div class="leftSection">
+            <img src="../assets/images/Menu_page/rice-bowl 1.svg" alt="chef's hat" class="section-icon">
+
+            <h2>rice bowl</h2>
+          </div>
+          <a href="/categoryLlisting.html?category=rice-bowls">View All
+            <img src="../assets/icons/home_page/view arrow.svg" alt="arrow" class="arrow-icon">
+          </a>
+        </main>
+
+        <main class="itemContainer">
+
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/ChickenRiceBowl.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Rice Bowl</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 199</p>
+                </main>
+                <main class="rating">
+                  ★ 4.7 <span>(410)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 2 -->
+          <figure class="card">
+            <span class="tag">BESTSELLER</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/PaneerRiceBowl.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Paneer Rice Bowl</h3>
+              <main class="bottom-row">
+
+                <main>
+                  <p class="price">₹ 179</p>
+                </main>
+                <main class="rating">
+                  ★ 4.4 <span>(368)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 3 -->
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/SpicyChickenBowl.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Spicy Chicken Bowl</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 219</p>
+                </main>
+                <main class="rating">
+                  ★ 4.8 <span>(668)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 4 -->
+          <figure class="card">
+            <span class="tag new">NEW</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/MixedVegRiceBowl.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Mixed Veg Rice Bowl</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">
+                    <!-- <span class="old-price">₹ 349</span> -->
+                    ₹ 169
+                  </p>
+                </main>
+                <main class="rating">
+                  ★ 4.4 <span>(308)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+        </main>
+      </main>
+
+      <main class="popularItemsmain" data-category="bengali-chicken">
+
+        <main class="section-title">
+          <div class="leftSection">
+            <img src="../assets/images/Menu_page/peking-duck 1.svg" alt="chef's hat" class="section-icon">
+
+            <h2>Bengali chicken</h2>
+          </div>
+          <a href="/categoryLlisting.html?category=bengali-chicken">View All
+            <img src="../assets/icons/home_page/view arrow.svg" alt="arrow" class="arrow-icon">
+          </a>
+        </main>
+
+        <main class="itemContainer">
+
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/BengaliChickenCurry.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Bengali Chicken Curry</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 299</p>
+                </main>
+                <main class="rating">
+                  ★ 4.8 <span>(410)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 2 -->
+          <figure class="card">
+            <span class="tag">BESTSELLER</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/bengali1.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Kosha (Bengali Style)</h3>
+              <main class="bottom-row">
+
+                <main>
+                  <p class="price">₹ 399</p>
+                </main>
+                <main class="rating">
+                  ★ 4.9 <span>(368)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 3 -->
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/ChickenJhol.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Jhol</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 249</p>
+                </main>
+                <main class="rating">
+                  ★ 4.4 <span>(668)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 4 -->
+          <figure class="card">
+            <span class="tag new">NEW</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/ChickenDakBungalow.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Dak Bungalow</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">
+                    <!-- <span class="old-price">₹ 899</span> -->
+                    ₹ 349
+                  </p>
+                </main>
+                <main class="rating">
+                  ★ 4.7 <span>(308)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+        </main>
+      </main>
+
+      <main class="popularItemsmain" data-category="rolls">
+
+        <main class="section-title">
+         <div class="leftSection">
+            <img src="../assets/images/Menu_page/kebab (2) 1.svg" alt="chef's hat" class="section-icon">
+
+            <h2>rolls</h2>
+          </div>
+          <a href="/categoryLlisting.html?category=rolls">View All
+            <img src="../assets/icons/home_page/view arrow.svg" alt="arrow" class="arrow-icon">
+          </a>
+        </main>
+
+        <main class="itemContainer">
+
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/ChickenKathiRoll.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Kathi Roll</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 129</p>
+                </main>
+                <main class="rating">
+                  ★ 4.8 <span>(410)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 2 -->
+          <figure class="card">
+            <span class="tag">BESTSELLER</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/EggChickenRoll.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Egg Chicken Roll</h3>
+              <main class="bottom-row">
+
+                <main>
+                  <p class="price">₹ 139</p>
+                </main>
+                <main class="rating">
+                  ★ 4.5 <span>(368)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 3 -->
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/VegMayoRoll.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Veg Mayo Roll</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 109</p>
+                </main>
+                <main class="rating">
+                  ★ 4.1 <span>(668)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 4 -->
+          <figure class="card">
+            <span class="tag new">NEW</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/DoubleChickenRoll.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Double Chicken Roll</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">
+                    <!-- <span class="old-price">₹ 899</span> -->
+                    ₹ 169
+                  </p>
+                </main>
+                <main class="rating">
+                  ★ 4.9 <span>(308)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+        </main>
+      </main>
+
+      <main class="popularItemsmain" data-category="bengali-thali">
+
+        <main class="section-title">
+          <div class="leftSection">
+            <img src="../assets/images/Menu_page/thali 1.svg" alt="chef's hat" class="section-icon">
+
+            <h2>bengali thali</h2>
+          </div>
+          <a href="/categoryLlisting.html?category=bengali-thali">View All
+            <img src="../assets/icons/home_page/view arrow.svg" alt="arrow" class="arrow-icon">
+          </a>
+        </main>
+
+        <main class="itemContainer">
+
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/ChickenBengaliThali.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Chicken Bengali Thali</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 299</p>
+                </main>
+                <main class="rating">
+                  ★ 4.8 <span>(410)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 2 -->
+          <figure class="card">
+            <span class="tag">BESTSELLER</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/MuttonBengaliThali.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Mutton Bengali Thali</h3>
+              <main class="bottom-row">
+
+                <main>
+                  <p class="price">₹ 329</p>
+                </main>
+                <main class="rating">
+                  ★ 4.9 <span>(368)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 3 -->
+          <figure class="card">
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/FishBengaliThali.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Fish Bengali Thali</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">₹ 249</p>
+                </main>
+                <main class="rating">
+                  ★ 4.4 <span>(668)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+          <!-- CARD 4 -->
+          <figure class="card">
+            <span class="tag new">NEW</span>
+            <!-- <span class="heart-icon" onclick="toggleWishlist(this)">♡</span> -->
+            <img src="../assets/images/Menu_page/VegBengaliThali.png" alt="">
+
+            <figcaption class="card-caption">
+              <h3>Veg Bengali Thali</h3>
+              <main class="bottom-row">
+                <main>
+                  <p class="price">
+                    <!-- <span class="old-price">₹ 350</span> -->
+                    ₹ 249
+                  </p>
+                </main>
+                <main class="rating">
+                  ★ 4.4 <span>(308)</span>
+                </main>
+              </main>
+              <button class="cart-btn">
+                Add to Cart
+                <span>+</span>
+              </button>
+            </figcaption>
+          </figure>
+
+        </main>
+      </main>
+
+    </div>
+    <div id="toast"></div>
+    <div class="clear"></div>
+  </section>
+
+
+  <!-- order-banner -->
+
+  <section class="orderBanner">
+    <div class="container">
+
+    <figure class="banner-content">
+            <img src="../assets/images/Menu_page/emojione-monotone_pot-of-food.svg" alt="chef's hat" class="foodIcon">
+           
+           <figcaption  class="banner-caption">
+            <h2>Craving Something Delicious ?</h2>
+        <p>Order Now And Enjoy Fresh , Hot ,Delicious Meal At Your Doorstep.</p>
+    </figcaption>
+      </figure>
+
+    <main class="banner-action">
+      <button class="order-btn">
+        ORDER NOW 
+        <img src="../assets/images/Menu_page/orderAroow.svg" alt="arrow" class="order-arrow">
+      </button>
+    </main>
+
+    </div>
+    <div class="clear"></div>
+  </section>
+
+</body>
+
+</html>
+
+
+<!-- Footer Component -->
+<footer id="footer-placeholder"></footer>
+<!-- JS -->
+<script src="../js/layout.js"></script>
+<script src="./js/pages/menu.js"></script>
+
+<script src="./js/auth.js" defer></script>
+</body>
+
+</html>

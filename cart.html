@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Page</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/loginDrawer.css">
+    <link rel="stylesheet" href="../css/cart.css" />
+</head>
+
+<body>
+    <header id="header-placeholder"></header>
+    <div id="login-placeholder"></div>
+
+    <section class="cartPage">
+        <div class="container">
+            <!-- TITLE -->
+
+            <h1 class="cart-title">
+                <img src="../assets/icons/Cart_page/cart.svg" alt="Cart" /> YOUR CART</h1>
+
+            <p class="cart-subtitle">
+                Review Your Items And Proceed To Checkout
+            </p>
+
+            <!-- EMPTY LAYOUT -->
+
+            <div id="emptyCart" class="empty-cart" style="display:none;">
+
+                <main class="left-section">
+                    <figure>
+                        <img src="../assets/icons/Cart_page/Fresh.svg" alt="Empty Cart Figure">
+                        <figcaption>
+                            <h3>Freshly Prepared</h3>
+                            <p>Cooked With Care and Quality Ingredients.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="../assets/icons/Cart_page/delivery img.svg" alt="Empty Cart Figure">
+                    
+                    <figcaption>
+                            <h3>On-time Delivery</h3>
+                            <p>quick delivery at your doorstep.</p>
+                        </figcaption>
+                    </figure>
+
+
+                    <figure>
+                        <img src="../assets/icons/Cart_page/packaging icon.svg" alt="Empty Cart Figure">
+                    
+                    <figcaption>
+                            <h3>Safe Packaging</h3>
+                            <p>Hygeinic and Secure Packaging.</p>
+                        </figcaption>
+                    </figure>
+
+                </main>
+
+                <main class="right-section">
+                    <img src="../assets/icons/Cart_page/empty_cart.png" alt="Empty Cart">
+
+                    <h2>Your Cart is Empty</h2>
+
+                    <!-- <p>
+                        add some delicious items from the menu and make <br> your meal special.
+                    </p> -->
+
+                    <a href="./menu.html" class="shop-btn">
+                        Browse Menu
+                       <img src="../assets/icons/cart_page/Arrow 6.svg" alt="Browse Menu" class="arrow-icon"> 
+                    </a>
+                </main>
+
+
+            </div>
+            <!-- LAYOUT -->
+
+            <div class="cart-layout" id="cartLayout">
+
+                <!-- LEFT -->
+
+                <!-- <div class="cart-items">
+
+        <div class="cart-card">
+
+          <img src="../assets/images/home_page/food1.png" alt="Chicken Kosha" class="food-image">
+
+          <div class="food-details">
+
+            <h3>Chicken Kosha</h3>
+
+            <p>
+              4 Pieces of Juicy, Tender Chicken With Rich Bengali Style Gravy.
+            </p>
+
+            <div class="food-price">₹ 229</div>
+
+          </div>
+
+          <div class="qty-box">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+
+          <div class="delete-btn">🗑️</div>
+
+        </div>
+
+
+        <div class="cart-card">
+
+           <img src="../assets/images/home_page/food1.png" alt="Chicken Kosha" class="food-image">
+
+          <div class="food-details">
+
+            <h3>Chicken Rezala</h3>
+
+            <p>
+              Creamy Mughlai Bengali Chicken Dish Served With Rich Flavor.
+            </p>
+
+            <div class="food-price">₹ 249</div>
+
+          </div>
+
+          <div class="qty-box">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+
+          <div class="delete-btn">🗑️</div>
+
+        </div>
+
+
+        <div class="cart-card">
+
+           <img src="../assets/images/home_page/food1.png" alt="Chicken Kosha" class="food-image">
+
+          <div class="food-details">
+
+            <h3>Chicken Rezala</h3>
+
+            <p>
+              Creamy Mughlai Bengali Chicken Dish Served With Rich Flavor.
+            </p>
+
+            <div class="food-price">₹ 249</div>
+
+          </div>
+
+          <div class="qty-box">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+
+          <div class="delete-btn">🗑️</div>
+
+        </div>
+      </div> -->
+                <div class="cart-items" id="cartItems"></div>
+
+                <!-- RIGHT -->
+
+                <div class="summary-box">
+
+                    <div class="summary-header">
+                        <img src="../assets/icons/Cart_page/Full Shopping Basket.svg" alt="Summary"> Order Summary
+                    </div>
+
+                    <main class="price-details">
+                        <div class="summary-row">
+                            <span>Sub Total (<span id="itemCount">0</span> items)</span>
+                            <span id="subtotal">₹ 0</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Delivery Fee</span>
+                            <span>₹ 30</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Packaging Fee</span>
+                            <span>₹ 10</span>
+                        </div>
+
+                        <hr>
+
+                        <div class="summary-row total-row">
+                            <span>Total Amount</span>
+                            <span id="totalAmount">₹ 0</span>
+                        </div>
+
+                        <div class="summary-row discount-row">
+                            <span>Discount</span>
+                            <span id="discountAmount">- ₹ 0</span>
+                        </div>
+
+                        <hr>
+
+                        <div class="summary-total">
+                            <span>Grand Total</span>
+                            <span id="grandTotal">₹ 0</span>
+                        </div>
+
+                        <div class="save-box">
+                            🎉 You Saved ₹ <span id="savedAmount">0</span> On This Order
+                        </div>
+
+                        <div class="coupon-wrapper">
+
+                            <input type="text" id="couponCode" class="coupon-input" placeholder="Apply Coupon Code">
+
+                            <button class="coupon-btn" onclick="applyCoupon()">
+                                →
+                            </button>
+
+                        </div>
+
+                        <a class="checkout-btn" href="/checkout.html">
+                           Proceed To Checkout!
+                        </a>
+                    </main>
+                </div>
+
+            </div>
+
+            <!-- WHY CHOOSE -->
+
+            <section class="whyChooseSection">
+                <div class="container">
+                    <h2>Why Choose Us</h2>
+
+
+                    <main class="why">
+
+                        <main class="why-box">
+                            <main class="why-icon">
+                                <i class="fa-solid fa-leaf"></i>
+                            </main>
+                            <h4>Fresh Ingredients</h4>
+                            <p>We use only Fresh & <br> high quality ingredients.</p>
+                        </main>
+
+                        <main class="why-box">
+                            <main class="why-icon yellow">
+                                <i class="fa-solid fa-tags"></i>
+                            </main>
+                            <h4>Affordable Price</h4>
+                            <p>Best quality food at <br> reasonable prices.</p>
+                        </main>
+
+                        <main class="why-box">
+                            <main class="why-icon orange">
+                                <i class="fa-solid fa-shield"></i>
+                            </main>
+                            <h4>Hygienic Cooking</h4>
+                            <p>We follow strict hygiene <br> and safety standard.</p>
+                        </main>
+
+                        <main class="why-box">
+                            <main class="why-icon green">
+                                <i class="fa-solid fa-wallet"></i>
+                            </main>
+                            <h4>Easy Payment</h4>
+                            <p>COD, cash, Card and <br> more available</p>
+                        </main>
+
+                    </main>
+
+                </div>
+                <div class="clear"></div>
+            </section>
+
+        </div>
+    </section>
+    <!-- Footer Component -->
+    <footer id="footer-placeholder"></footer>
+    <!-- JS -->
+    <script src="../js/layout.js"></script>
+    <script src="../js/pages/cart.js"></script>
+    
+    <script src="./js/auth.js" defer></script>
+</body>
+
+</html>

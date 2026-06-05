@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/loginDrawer.css">
+    <link rel="stylesheet" href="/css/myOrder.css">
+</head>
+<body>
+    <header id="header-placeholder"></header>
+    <div id="login-placeholder"></div>
+    
+    <main class="orders-page">
+        <div class="container">
+
+    <section class="orders-header">
+        <h1><img src="./assets/images/header_section/orders.svg"> MY ORDERS</h1>
+        <p>Track, View And Reorder Your Favorite Meals.</p>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="order-filters">
+        <button class="active">All Orders</button>
+        <button>Delivered</button>
+        <button>Cancelled</button>
+        <button>Preparing</button>
+    </section>
+
+    <!-- ORDER CARD -->
+    <section class="order-card" data-status="delivered">
+
+        <!-- LEFT -->
+        <div class="order-info">
+            <div>
+                <small>Order ID</small>
+                <h4>BBX20260525087</h4>
+            </div>
+
+            <div>
+                <small>Date</small>
+                <p>15 May 2026, 07:40 PM</p>
+            </div>
+
+            <div>
+                <small>Total Amount</small>
+                <h3>₹ 899</h3>
+            </div>
+        </div>
+
+        <!-- CENTER -->
+        <div class="order-items">
+
+            <div class="item">
+                <img src="./assets/images/Menu_page/bengali1.png" alt="">
+                <div>
+                    <h4>Chicken Kosha</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="./assets/images/Menu_page/chickenComboBox.png" alt="">
+                <div>
+                    <h4>Chicken Combo Box</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="./assets/images/Menu_page/SpicyChickenBowl.png" alt="">
+                <div>
+                    <h4>Spicy Chicken Bowl</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="order-status">
+
+            <span class="status delivered">
+                Delivered
+            </span>
+
+            <div class="status-date">
+                <small>Delivered On</small>
+                <p>15 May 2026, 08:32 PM</p>
+            </div>
+
+            <button class="outline-btn">
+                ↻ Reorder
+            </button>
+
+            <button class="dark-btn feedback-btn">
+                Give Feedback
+            </button>
+
+        </div>
+
+        <!-- Feedback Modal -->
+<div class="feedback-modal" id="feedbackModal">
+
+    <div class="feedback-content">
+
+        <button class="close-modal" id="closeFeedback">
+            ✕
+        </button>
+
+        <div class="feedback-header">
+
+            <div class="feedback-icon">
+                💬
+            </div>
+
+            <h3>
+                Write a <span>Review</span>
+            </h3>
+
+            <p>
+                How was your experience with this item?
+            </p>
+
+        </div>
+
+        <!-- Product -->
+
+        <div class="review-product">
+
+            <img src="./assets/images/Menu_page/bengali1.png" alt="Chicken Kosha">
+
+            <div>
+                <h4>Chicken Kosha</h4>
+                <small>₹ 229 • 1 Qty</small>
+            </div>
+
+        </div>
+
+        <!-- Rating -->
+
+        <div class="review-section">
+
+            <label>Your Rating</label>
+
+            <div class="rating-stars">
+
+                <span data-rate="1">★</span>
+                <span data-rate="2">★</span>
+                <span data-rate="3">★</span>
+                <span data-rate="4">★</span>
+                <span data-rate="5">★</span>
+
+            </div>
+
+        </div>
+
+        <!-- Review -->
+
+        <div class="review-section">
+
+            <label>Your Review (Optional)</label>
+
+            <textarea
+                maxlength="100"
+                placeholder="Share your experience.."
+                id="reviewText"></textarea>
+
+            <small id="charCount">
+                0 / 100
+            </small>
+
+        </div>
+
+        <!-- Upload -->
+
+        <div class="review-section">
+
+            <label>Add photo (Optional)</label>
+
+            <label class="upload-box">
+
+                <input type="file" multiple>
+
+                <div>
+                    📷
+                    <p>Upload Photo</p>
+                    <small>Max 3 Photos</small>
+                </div>
+
+            </label>
+
+        </div>
+
+        <!-- Actions -->
+
+        <div class="feedback-actions">
+
+            <button class="cancel-btn-modal" id="cancelReview">
+                Cancel
+            </button>
+
+            <button class="submit-btn-modal">
+                Submit Review
+            </button>
+
+        </div>
+
+        <p class="feedback-note">
+            Thank You For Your Feedback!
+        </p>
+
+    </div>
+
+</div>
+<div class="review-success" id="reviewSuccess">
+    ✅ Review Submitted Successfully!
+</div>
+
+    </section>
+
+
+
+    <!-- CANCELLED -->
+
+    <section class="order-card" data-status="cancelled">
+
+        <div class="order-info">
+            <small>Order ID</small>
+            <h4>BBX20260525087</h4>
+
+            <small>Date</small>
+            <p>20 May 2026, 08:40 PM</p>
+
+            <small>Total Amount</small>
+            <h3>₹ 499</h3>
+        </div>
+
+        <div class="order-items">
+
+            <div class="item">
+                <img src="./assets/images/Menu_page/bengali1.png" alt="">
+                <div>
+                    <h4>Chicken Kosha</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="./assets/images/Menu_page/SpicyChickenBowl.png" alt="">
+                <div>
+                    <h4>Spicy Chicken Bowl</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="order-status">
+
+            <span class="status cancelled">
+                Cancelled
+            </span>
+
+            <div class="status-date">
+                <small>Cancelled On</small>
+                <p>20 May 2026, 08:45 PM</p>
+            </div>
+
+            <button class="gray-btn">
+                ↻ Reorder
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PREPARING -->
+
+    <section class="order-card" data-status="preparing">
+
+        <div class="order-info">
+            <small>Order ID</small>
+            <h4>BBX20260525087</h4>
+
+            <small>Date</small>
+            <p>25 May 2026, 08:40 PM</p>
+
+            <small>Total Amount</small>
+            <h3>₹ 899</h3>
+        </div>
+
+        <div class="order-items">
+
+            <div class="item">
+                <img src="./assets/images/home_page/popularItem3.png" alt="">
+                <div>
+                    <h4>Couple Combo</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="./assets/images/Menu_page/FamilyMealBox.png" alt="">
+                <div>
+                    <h4>Family Meal Box</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="./assets/images/Menu_page/PaneerDelightPlatter.png" alt="">
+                <div>
+                    <h4>Paneer Delight Platter</h4>
+                    <small>x 1</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="order-status">
+
+            <span class="status preparing">
+                Preparing
+            </span>
+
+            <div class="status-date">
+                <small>Estimated Delivery</small>
+                <p>25 May 2026, 09:32 PM</p>
+            </div>
+
+            <button class="cancel-btn">
+                ✕ Cancel Order
+            </button>
+
+            <button class="outline-btn">
+                ↻ Reorder
+            </button>
+
+        </div>
+
+    </section>
+
+    <p class="end-order">
+        That's all your order! 😊
+    </p>
+
+</div>
+
+
+
+</main>
+
+
+    <!-- Footer Component -->
+    <footer id="footer-placeholder"></footer>
+    <!-- JS -->
+    <script src="./js/layout.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/pages/myOrder.js"></script>
+
+</body>
+</html>
